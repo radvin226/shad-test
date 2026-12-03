@@ -1,1 +1,7 @@
 radvinshad==1.2.0
+aiohttp
+aiofiles
+aiosqlite
+pycryptodome
+rich
+mutagen
